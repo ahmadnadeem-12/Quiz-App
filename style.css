@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+*::selection{
+    background-color: rgb(4, 14, 72);
+    color: white;
+}
+body{
+    background-color: rgb(4, 14, 72);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 35%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.title h1{
+    padding: 10px 0px;
+    border-bottom: 2px solid;
+    border-color: gray;
+    color: rgb(4, 14, 72);
+}
+.radio{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.radio p{
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: rgb(4, 14, 72);
+}
+.option{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input{
+    display: none;
+}
+label{
+    display: block;
+    border-radius: 4px;
+    border: 1px solid gray;
+    padding: 5px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+label:hover{
+    background-color: #222;
+    color: white;
+}
+.green {
+    background-color: #4CAF50; 
+    color: white;
+}
+.red {
+    background-color: #f44336; 
+    color: white;
+}
+button{
+    background-color: rgb(4, 14, 72);
+    color: white;
+    font-weight: 600;
+    width: max-content;
+    padding: 10px 40px;
+    border: none;
+    border-radius: 5px;
+    margin: auto;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(2, 8, 44);
+}
+
+
+
